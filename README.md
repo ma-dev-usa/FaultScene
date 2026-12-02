@@ -21,6 +21,19 @@ This project demonstrates backend engineering, microservice debugging, API relia
 - Pytest validation
 - GitHub Actions CI
 
+## Run the automated tests
+
+From the repository root, using Python 3.11 (the version used by CI):
+
+```bash
+python -m venv .venv
+# Activate the virtual environment for your shell before installing dependencies.
+python -m pip install -r requirements.txt
+python -m pytest -q
+```
+
+The GitHub Actions workflow runs the pytest suite on pushes and pull requests. These commands reproduce its test invocation; they do not by themselves verify a running Docker deployment.
+
 ## Architecture
 
 ```text
